@@ -1,0 +1,17 @@
+[
+    {
+        "id":1,
+        "nome":"X-Burguer",
+        "preco": 25
+    },
+    {
+        "id":2,
+        "nome":"Batata frita",
+        "preco": 15
+    },
+    {
+        "id":3,
+        "nome":"Guarana",
+        "preco": 6
+    }
+]

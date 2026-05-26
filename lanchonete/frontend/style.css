@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px;
+}
+h1{
+    color: #d35400;
+}
+.card{
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+button{
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
